@@ -254,21 +254,3 @@ The following scenarios were successfully verified.
 
 ---
 
-# ⚠️ Known Limitations
-
-- Worker output is displayed in the terminal instead of being written to log files.
-- Job priority scheduling is not implemented.
-- Delayed/scheduled jobs beyond retry backoff are not supported.
-
----
-
-# 🎥 Demo
-
-Demo Video Link:
-
-```
-Add Google Drive Link Here
-```
-
----
-
